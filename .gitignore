@@ -1,0 +1,23 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# zmienne z prawdziwymi danymi
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# AWS / edytory
+.aws/
+.idea/
+.vscode/
+*.swp
